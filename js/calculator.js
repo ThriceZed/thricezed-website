@@ -86,9 +86,9 @@ function updateDisplay() {
   }
 }
 
-const CONTACT_PHONE = '+13163504148';
+const CONTACT_DM = 'https://ig.me/m/thricezed';
 
-function buildRequestSms() {
+function buildRequestMessage() {
   const parts = [
     `${state.homeGames} home`,
     `${state.awayGames} away`,
@@ -101,7 +101,7 @@ function buildRequestSms() {
   const body = `Hi ThriceZed, I'd like a custom package: ${parts.join(', ')}. `
     + `Estimated total $${total.toFixed(0)}.`;
 
-  return `sms:${CONTACT_PHONE}?&body=${encodeURIComponent(body)}`;
+  return body;
 }
 
 function bindStepper(fieldName, { min = 0, max = 99 } = {}) {
@@ -134,7 +134,21 @@ document.addEventListener('DOMContentLoaded', () => {
       e.preventDefault();
       const { totalGames } = calculateTotal();
       if (totalGames < ELITE_MIN_GAMES) return;
-      window.location.href = buildRequestSms();
+      // Instagram DMs can't be prefilled, so copy the request first and
+      // let the client paste it into the chat.
+      const message = buildRequestMessage();
+      const openDm = () => window.open(CONTACT_DM, '_blank', 'noopener');
+      const label = requestBtn.textContent;
+      const done = () => {
+        requestBtn.textContent = 'Copied! Paste it in the DM';
+        setTimeout(() => { requestBtn.textContent = label; }, 4000);
+        openDm();
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(message).then(done, openDm);
+      } else {
+        openDm();
+      }
     });
   }
 
