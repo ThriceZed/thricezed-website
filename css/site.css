@@ -110,17 +110,6 @@ section { margin-top: clamp(4.5rem, 11vw, 9rem); }
 /* ---------- CCNA practice drill ---------- */
 .drill { border-top: 1px solid var(--hair); padding-top: 1.6rem; }
 
-.topics { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 2rem; }
-.topics button {
-  font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.02em;
-  color: var(--grey); background: none;
-  border: 1px solid var(--hair); border-radius: 999px;
-  padding: 0.3rem 0.75rem; cursor: pointer;
-  transition: border-color .18s ease, color .18s ease;
-}
-.topics button:hover { border-color: var(--grey); }
-.topics button[aria-pressed="true"] { color: var(--paper); background: var(--ink); border-color: var(--ink); }
-
 .q {
   font-size: clamp(1.1rem, 2.6vw, 1.5rem);
   letter-spacing: -0.02em; line-height: 1.3;

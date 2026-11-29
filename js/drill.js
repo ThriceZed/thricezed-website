@@ -172,38 +172,15 @@
   var goEl = document.getElementById('go');
   var revealEl = document.getElementById('reveal');
   var vEl = document.getElementById('verdict');
-  var topicsEl = document.getElementById('topics');
   var tStreak = document.getElementById('t-streak');
   var tOk = document.getElementById('t-ok');
   var tN = document.getElementById('t-n');
 
-  var LABELS = {
-    network: 'Network', broadcast: 'Broadcast', firsthost: 'First host',
-    lasthost: 'Last host', hosts: 'Host count', mask: 'Mask',
-    cidr: 'CIDR', wildcard: 'Wildcard', samenet: 'Same subnet'
-  };
-
-  var active = D.ORDER.slice();
   var current = null, answered = false;
   var streak = 0, ok = 0, n = 0;
 
-  D.ORDER.forEach(function (t) {
-    var b = document.createElement('button');
-    b.type = 'button';
-    b.textContent = LABELS[t];
-    b.setAttribute('aria-pressed', 'true');
-    b.addEventListener('click', function () {
-      var i = active.indexOf(t);
-      if (i >= 0) { if (active.length === 1) return; active.splice(i, 1); }
-      else active.push(t);
-      b.setAttribute('aria-pressed', active.indexOf(t) >= 0 ? 'true' : 'false');
-      next();
-    });
-    topicsEl.appendChild(b);
-  });
-
   function next() {
-    current = D.makeQuestion(active);
+    current = D.makeQuestion();
     answered = false;
     qEl.innerHTML = current.prompt.replace(
       /((?:\d{1,3}\.){3}\d{1,3}(?:\/\d{1,2})?|\/\d{1,2})/g, '<b>$1</b>');
