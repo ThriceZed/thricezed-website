@@ -8,33 +8,20 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=3">
+<link rel="stylesheet" href="css/site.css?v=4">
 </head>
 <body>
 
-<!-- ============ POWER ON ============ -->
+<!-- power on: sync only, no bars -->
 <div id="boot">
-  <div id="bars">
-    <span style="background:#c0c0c0"></span><span style="background:#c0c000"></span>
-    <span style="background:#00c0c0"></span><span style="background:#00c000"></span>
-    <span style="background:#c000c0"></span><span style="background:#c00000"></span>
-    <span style="background:#0000c0"></span>
-  </div>
   <div id="boot-line"></div>
   <div id="boot-txt">No sync</div>
   <button id="boot-skip" type="button">Skip</button>
 </div>
 
-
-<!-- signal spine -->
 <div id="spine"><div id="spine-fill"></div></div>
-<div id="spine-head"></div>
 
-<!-- ---------------- 00 IDENTITY ---------------- -->
 <header class="hero wrap" id="top">
-  <div class="node"><i></i><b></b></div>
-
-  <div class="lbl lbl-faint rv" style="margin-bottom:1.5rem;">00 &nbsp;/&nbsp; Identity</div>
   <h1 class="rv">Nicholas<br>Golden</h1>
 
   <div class="chain rv">
@@ -48,19 +35,13 @@
   <div class="lbl hero-loc rv">Charlotte, North Carolina</div>
 </header>
 
-<!-- ---------------- 01 SIGNAL ---------------- -->
 <section class="sec wrap" id="about">
-  <div class="node"><i></i><b></b></div>
-  <div class="sec-head"><span class="lbl lbl-faint">01 &nbsp;/&nbsp; Signal</span></div>
-
   <p class="lede rv">I shoot, direct and edit video, and I work across broadcast and network engineering.</p>
   <p class="body-text rv">I came to the engineering side through family in the industry and a lot of self teaching. I have run ThriceZed since 2021, producing work for athletes, schools and programs, and building the software I wanted to exist along the way.</p>
 </section>
 
-<!-- ---------------- 02 BUILT ---------------- -->
 <section class="sec wrap" id="work">
-  <div class="node"><i></i><b></b></div>
-  <div class="sec-head"><span class="lbl lbl-faint">02 &nbsp;/&nbsp; Built</span><h2>Software</h2></div>
+  <div class="sec-head"><h2>Software</h2></div>
 
   <article class="piece rv">
     <div class="piece-grid">
@@ -73,9 +54,6 @@
         <p>ThriceZed Tracking Studio Pro. A camera tracking add-on that brings a full matchmove workflow into Blender, built to get a clean, reliable solve quickly.</p>
         <div class="piece-links">
           <a class="lnk" href="https://github.com/ThriceZed/thricezed-website/releases/download/ttsp-v0.9.1/TTSP_v0.9.1.zip">Download</a>
-        </div>
-        <div class="shot" style="margin-top:1.8rem;">
-          <img src="assets/img/ttsp-screenshot.jpg" alt="TTSP solving a camera track inside Blender">
         </div>
       </div>
     </div>
@@ -93,19 +71,13 @@
         <div class="piece-links">
           <a class="lnk" href="https://github.com/ThriceZed/thricezed-website/releases/download/tzpfm-v1.0.0/TZPFM_v1.0.0.dmg">Download</a>
         </div>
-        <div class="shot" style="margin-top:1.8rem;">
-          <img src="assets/img/tzpfm-screenshot.png" alt="TZPFM building a nested project folder template">
-        </div>
       </div>
     </div>
   </article>
 </section>
 
-<!-- ---------------- 03 SHOT ---------------- -->
 <section class="sec wrap" id="creative">
-  <div class="node"><i></i><b></b></div>
-  <div class="sec-head"><span class="lbl lbl-faint">03 &nbsp;/&nbsp; Shot</span><h2>Creative</h2></div>
-
+  <div class="sec-head"><h2>Creative</h2></div>
   <div class="rows rv">
     <div class="row">
       <span class="lbl when">Film</span>
@@ -125,11 +97,8 @@
   </div>
 </section>
 
-<!-- ---------------- 04 ROUTED ---------------- -->
 <section class="sec wrap" id="experience">
-  <div class="node"><i></i><b></b></div>
-  <div class="sec-head"><span class="lbl lbl-faint">04 &nbsp;/&nbsp; Routed</span><h2>Experience</h2></div>
-
+  <div class="sec-head"><h2>Experience</h2></div>
   <div class="rows rv">
     <div class="row">
       <span class="lbl when">2021 &ndash; Present</span>
@@ -150,11 +119,8 @@
   </div>
 </section>
 
-<!-- ---------------- 05 SOURCE ---------------- -->
 <section class="sec wrap" id="education">
-  <div class="node"><i></i><b></b></div>
-  <div class="sec-head"><span class="lbl lbl-faint">05 &nbsp;/&nbsp; Source</span><h2>Education</h2></div>
-
+  <div class="sec-head"><h2>Education</h2></div>
   <div class="rows rv">
     <div class="row">
       <span class="lbl when">Current</span>
@@ -167,11 +133,8 @@
   </div>
 </section>
 
-<!-- ---------------- 06 PATCH ---------------- -->
 <section class="sec wrap" id="contact">
-  <div class="node"><i></i><b></b></div>
-  <div class="sec-head"><span class="lbl lbl-faint">06 &nbsp;/&nbsp; Patch</span><h2>Contact</h2></div>
-
+  <div class="sec-head"><h2>Contact</h2></div>
   <div class="contact-grid rv">
     <div>
       <div class="lbl k">Email</div>
@@ -189,35 +152,21 @@
   <span class="lbl lbl-faint">Charlotte, North Carolina</span>
 </footer>
 
-<!-- ============ STATUS BAR ============ -->
-<div id="statusbar">
-  <span class="sb-item sb-src"><span id="tally"></span>SRC <span class="v" id="src">00 Identity</span></span>
-  <span class="sb-item"><canvas id="scope" width="208" height="56"></canvas></span>
-  <span class="sb-item sb-spacer sb-fmt">1080i59.94 <span class="v">SDI</span></span>
-  <span class="sb-item">TC <span class="v" id="tc">00:00:00;00</span> <span class="lbl-faint">DF</span></span>
-</div>
-
 <script>
 (function () {
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var pad = function (n) { return (n < 10 ? '0' : '') + n; };
 
-  /* ===================== POWER ON =====================
-     Dead monitor, a sync line strikes, colour bars for a beat,
-     then the feed resolves. Runs once, skippable. */
+  /* power on: sync line, then the page */
   var boot = document.getElementById('boot');
-  var bars = document.getElementById('bars');
   var line = document.getElementById('boot-line');
   var btxt = document.getElementById('boot-txt');
   var skip = document.getElementById('boot-skip');
-  var bar  = document.getElementById('statusbar');
   var booted = false;
 
   function finishBoot() {
-    if (booted) return;
+    if (booted || !boot) return;
     booted = true;
     boot.classList.add('done');
-    bar.classList.add('on');
     setTimeout(function () { if (boot.parentNode) boot.parentNode.removeChild(boot); }, 700);
   }
   if (skip) skip.addEventListener('click', finishBoot);
@@ -228,137 +177,31 @@
     setTimeout(function () {
       line.style.transition = 'transform .22s cubic-bezier(.2,.9,.3,1)';
       line.style.transform = 'scaleX(1)';
-      btxt.textContent = 'Sync';
-    }, 260);
+      btxt.textContent = 'Signal locked';
+    }, 240);
     setTimeout(function () {
-      line.style.transition = 'opacity .15s ease';
+      line.style.transition = 'opacity .2s ease';
       line.style.opacity = '0';
-      bars.classList.add('on');
-      btxt.textContent = 'Colour bars / 75%';
-    }, 620);
-    setTimeout(function () { btxt.textContent = 'Signal locked'; }, 1450);
-    setTimeout(finishBoot, 1900);
+    }, 760);
+    setTimeout(finishBoot, 1050);
   }
 
-  /* ===================== NTSC DROP FRAME =====================
-     29.97 fps. Drop-frame skips frame numbers 00 and 01 at the top of
-     every minute except minutes divisible by 10, so wall clock and
-     timecode stay in step. Semicolon before frames marks drop-frame. */
-  var tcEl = document.getElementById('tc');
-  var t0 = Date.now();
-
-  function dfTimecode(frameNumber) {
-    var dropFrames    = 2;
-    var framesPerMin  = 30 * 60 - dropFrames;          /* 1798  */
-    var framesPer10   = 30 * 60 * 10 - dropFrames * 9; /* 17982 */
-
-    var d = Math.floor(frameNumber / framesPer10);
-    var m = frameNumber % framesPer10;
-
-    var adj = dropFrames * 9 * d;
-    if (m >= dropFrames) adj += dropFrames * Math.floor((m - dropFrames) / framesPerMin);
-
-    var f = frameNumber + adj;
-    return pad(Math.floor(f / 108000) % 24) + ':' +
-           pad(Math.floor(f / 1800) % 60)   + ':' +
-           pad(Math.floor(f / 30) % 60)     + ';' +
-           pad(f % 30);
-  }
-
-  function tickTC() {
-    if (tcEl) {
-      var secs = (Date.now() - t0) / 1000;
-      tcEl.textContent = dfTimecode(Math.floor(secs * 30000 / 1001));
-    }
-    setTimeout(tickTC, 33);
-  }
-  tickTC();
-
-  /* ===================== WFM SCOPE =====================
-     Luma waveform. Trace level follows scroll position, so the scope is
-     actually reading the page rather than looping a canned animation. */
-  var cv = document.getElementById('scope');
-  if (cv && !reduce) {
-    var cx = cv.getContext('2d');
-    var W = cv.width, H = cv.height;
-
-    function scrollP() {
-      var h = document.documentElement.scrollHeight - window.innerHeight;
-      return h > 0 ? Math.min(1, Math.max(0, window.scrollY / h)) : 0;
-    }
-
-    function drawScope(t) {
-      cx.clearRect(0, 0, W, H);
-
-      /* graticule: 0, 50, 100 IRE */
-      cx.strokeStyle = 'rgba(255,255,255,0.10)';
-      cx.lineWidth = 1;
-      [0.12, 0.5, 0.88].forEach(function (g) {
-        cx.beginPath();
-        cx.moveTo(0, Math.round(H * g) + 0.5);
-        cx.lineTo(W, Math.round(H * g) + 0.5);
-        cx.stroke();
-      });
-
-      /* trace */
-      var p = scrollP();
-      cx.strokeStyle = 'rgba(95,227,161,0.85)';
-      cx.lineWidth = 1;
-      cx.beginPath();
-      for (var x = 0; x < W; x++) {
-        var u = x / W;
-        var base = 0.30 + p * 0.45;
-        var wob  = Math.sin(u * 11 + t * 0.0016) * 0.07
-                 + Math.sin(u * 27 - t * 0.0027) * 0.045
-                 + (Math.random() - 0.5) * 0.035;
-        var y = H - (base + wob) * H;
-        y = Math.max(2, Math.min(H - 2, y));
-        if (x === 0) cx.moveTo(x, y); else cx.lineTo(x, y);
-      }
-      cx.stroke();
-
-      requestAnimationFrame(drawScope);
-    }
-    requestAnimationFrame(drawScope);
-  }
-
-  /* ===================== SPINE ===================== */
+  /* spine fills with scroll */
   var fill = document.getElementById('spine-fill');
-  var head = document.getElementById('spine-head');
   var ticking = false;
-
   function draw() {
     var h = document.documentElement.scrollHeight - window.innerHeight;
     var p = h > 0 ? Math.min(1, Math.max(0, window.scrollY / h)) : 0;
-    var y = p * window.innerHeight;
-    if (fill) fill.style.height = (window.scrollY + y) + 'px';
-    if (head) head.style.top = y + 'px';
+    if (fill) fill.style.height = (window.scrollY + p * window.innerHeight) + 'px';
     ticking = false;
   }
-  function onScroll() { if (!ticking) { ticking = true; requestAnimationFrame(draw); } }
-  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('scroll', function () {
+    if (!ticking) { ticking = true; requestAnimationFrame(draw); }
+  }, { passive: true });
   window.addEventListener('resize', draw);
   draw();
 
-  /* ===================== SOURCE READOUT + REVEALS ===================== */
-  var srcEl = document.getElementById('src');
-  var sections = [].slice.call(document.querySelectorAll('.hero, .sec'));
-
-  function updateSrc() {
-    if (!srcEl) return;
-    var best = null, bestTop = -Infinity;
-    sections.forEach(function (s) {
-      var top = s.getBoundingClientRect().top;
-      if (top <= window.innerHeight * 0.45 && top > bestTop) { bestTop = top; best = s; }
-    });
-    if (best) {
-      var l = best.querySelector('.lbl');
-      if (l) srcEl.textContent = l.textContent.replace(/\s*\/\s*/, ' ').replace(/\s+/g, ' ').trim();
-    }
-  }
-  window.addEventListener('scroll', updateSrc, { passive: true });
-  updateSrc();
-
+  /* reveals */
   var targets = document.querySelectorAll('.hero, .sec, .rv');
   if (!('IntersectionObserver' in window) || reduce) {
     targets.forEach(function (t) { t.classList.add('lit'); });
@@ -372,7 +215,5 @@
   }
 })();
 </script>
-
-
 </body>
 </html>
