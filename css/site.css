@@ -106,3 +106,49 @@ section { margin-top: clamp(4.5rem, 11vw, 9rem); }
 .rv { opacity: 0; transform: translateY(8px); transition: opacity .55s ease, transform .55s ease; }
 .rv.lit { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) { .rv { opacity: 1; transform: none; transition: none; } }
+
+/* ---------- CCNA practice drill ---------- */
+.drill { border-top: 1px solid var(--hair); padding-top: 1.6rem; }
+
+.topics { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 2rem; }
+.topics button {
+  font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.02em;
+  color: var(--grey); background: none;
+  border: 1px solid var(--hair); border-radius: 999px;
+  padding: 0.3rem 0.75rem; cursor: pointer;
+  transition: border-color .18s ease, color .18s ease;
+}
+.topics button:hover { border-color: var(--grey); }
+.topics button[aria-pressed="true"] { color: var(--paper); background: var(--ink); border-color: var(--ink); }
+
+.q {
+  font-size: clamp(1.1rem, 2.6vw, 1.5rem);
+  letter-spacing: -0.02em; line-height: 1.3;
+  min-height: 2.6em; max-width: 34ch;
+}
+.q b { font-family: var(--mono); font-weight: 400; font-size: 0.86em; letter-spacing: 0; }
+
+.answer { display: flex; flex-wrap: wrap; align-items: center; gap: 0.9rem; margin-top: 1.3rem; }
+.answer input {
+  font-family: var(--mono); font-size: 0.95rem; color: var(--ink);
+  background: none; border: 0; border-bottom: 1px solid var(--ink);
+  padding: 0.35rem 0.1rem; width: min(17rem, 68vw); outline: none;
+}
+.answer input::placeholder { color: var(--faint); }
+.answer button {
+  font-family: var(--mono); font-size: 0.7rem; letter-spacing: 0.02em;
+  background: none; border: 0; border-bottom: 1px solid var(--ink);
+  color: var(--ink); padding: 0 0 2px; cursor: pointer;
+  transition: opacity .18s ease;
+}
+.answer button:hover { opacity: 0.5; }
+
+.verdict { margin-top: 1.1rem; min-height: 3.4em; font-size: 0.95rem; }
+.verdict .ok  { color: #137a43; }
+.verdict .no  { color: #b4291f; }
+.verdict .exp { color: var(--grey); display: block; margin-top: 0.3rem; font-size: 0.9rem; }
+.verdict code { font-family: var(--mono); font-size: 0.88em; }
+
+.tally { display: flex; gap: 2.2rem; margin-top: 1.8rem; }
+.tally div span { display: block; }
+.tally .n { font-size: 1.25rem; font-weight: 500; font-variant-numeric: tabular-nums; }

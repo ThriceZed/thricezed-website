@@ -102,6 +102,26 @@
   </section>
 
   <section>
+    <div class="m sec-label">Certifications</div>
+
+    <div class="rec rv">
+      <div class="m">Adobe</div>
+      <div><h3>Adobe Certified Professional, Premiere Pro</h3></div>
+      <div class="m m-faint end">Held</div>
+    </div>
+    <div class="rec rv">
+      <div class="m">Python Institute</div>
+      <div><h3>Professional Tier Certification</h3></div>
+      <div class="m m-faint end">Held</div>
+    </div>
+    <div class="rec rv">
+      <div class="m">Cisco</div>
+      <div><h3>CCNA</h3></div>
+      <div class="m m-faint end">In progress</div>
+    </div>
+  </section>
+
+  <section id="education">
     <div class="m sec-label">Education</div>
     <div class="rec rv">
       <div class="m">Current</div>
@@ -110,6 +130,32 @@
         <p>Studying alongside self directed work in broadcast systems, networking and software development.</p>
       </div>
       <div class="m m-faint end">Charlotte, NC</div>
+    </div>
+  </section>
+
+  <section id="practice">
+    <div class="m sec-label">Practice</div>
+    <h3 style="font-size:1.02rem;font-weight:500;margin-bottom:0.4rem;">CCNA subnetting drill</h3>
+    <p style="color:var(--grey);font-size:0.95rem;max-width:52ch;margin-bottom:1.8rem;">A practice tool I built while studying for the CCNA. Questions are generated fresh each time, so it never repeats a set.</p>
+
+    <div class="drill">
+      <div class="topics" id="topics"></div>
+
+      <div class="q" id="q">Loading.</div>
+
+      <div class="answer">
+        <input id="ans" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Answer">
+        <button id="go" type="button">Check</button>
+        <button id="reveal" type="button" style="color:var(--grey);border-color:var(--hair);">Show answer</button>
+      </div>
+
+      <div class="verdict" id="verdict"></div>
+
+      <div class="tally">
+        <div><span class="m m-faint">Streak</span><span class="n" id="t-streak">0</span></div>
+        <div><span class="m m-faint">Correct</span><span class="n" id="t-ok">0</span></div>
+        <div><span class="m m-faint">Asked</span><span class="n" id="t-n">0</span></div>
+      </div>
     </div>
   </section>
 
@@ -128,6 +174,7 @@
 
 </main>
 
+<script src="js/drill.js?v=1"></script>
 <script>
 (function () {
   var t = document.querySelectorAll('.rv');
