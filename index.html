@@ -4,179 +4,214 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Nicholas Golden</title>
-<meta name="description" content="Nicholas Golden. Videography, cinematography, editing, broadcast engineering and network engineering. Based in Charlotte, North Carolina.">
+<meta name="description" content="Nicholas Golden. Videography, cinematography, editing, broadcast engineering and network engineering. Charlotte, North Carolina.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css?v=2">
 </head>
 <body>
 
-<nav class="nav">
-  <a href="#top" class="nav-name">Nicholas Golden</a>
-  <ul class="nav-links">
-    <li><a href="#work">Work</a></li>
-    <li><a href="#creative">Creative</a></li>
-    <li><a href="#experience">Experience</a></li>
-    <li><a href="#contact">Contact</a></li>
-  </ul>
-</nav>
+<!-- signal spine -->
+<div id="spine"><div id="spine-fill"></div></div>
+<div id="spine-head"></div>
 
-<!-- ---------------- HERO ---------------- -->
+<!-- ---------------- 00 IDENTITY ---------------- -->
 <header class="hero wrap" id="top">
-  <div class="hero-grid">
-    <div>
-      <h1>I make things that <em>move</em>, and the systems that carry them.</h1>
+  <div class="node"><i></i><b></b></div>
 
-      <div class="disciplines">
-        <span>Videography</span>
-        <span>Cinematography</span>
-        <span>Editing</span>
-        <span>Broadcast Engineering</span>
-        <span>Network Engineering</span>
-      </div>
+  <div class="lbl lbl-faint rv" style="margin-bottom:1.5rem;">00 &nbsp;/&nbsp; Identity</div>
+  <h1 class="rv">Nicholas<br>Golden</h1>
 
-      <p class="hero-meta">Charlotte, North Carolina</p>
-    </div>
-
-    <div class="portrait">
-      <!-- Replace this block with: <img src="assets/img/portrait.jpg" alt="Nicholas Golden"> -->
-      <div class="ph">Portrait<br>coming</div>
-    </div>
+  <div class="chain rv">
+    <span class="d">Videography</span><span class="j"></span>
+    <span class="d">Cinematography</span><span class="j"></span>
+    <span class="d">Editing</span><span class="j"></span>
+    <span class="d">Broadcast Eng.</span><span class="j"></span>
+    <span class="d">Network Eng.</span>
   </div>
+
+  <div class="lbl hero-loc rv">Charlotte, North Carolina</div>
 </header>
 
-<!-- ---------------- ABOUT ---------------- -->
-<section class="section" id="about">
-  <div class="wrap">
-    <div class="sec-label">About</div>
-    <p class="lede">I am a filmmaker based in Charlotte, North Carolina. I shoot, direct and edit video, and I work across broadcast and network engineering, which I came to through family in the industry and a lot of self teaching.</p>
-    <p class="body-text" style="margin-top:1.3rem;">I have run ThriceZed since 2021, producing work for athletes, schools and programs, and building the software I wanted to exist along the way. That includes a camera tracking addon for Blender and a project manager for macOS, both of which are below.</p>
-  </div>
+<!-- ---------------- 01 SIGNAL ---------------- -->
+<section class="sec wrap" id="about">
+  <div class="node"><i></i><b></b></div>
+  <div class="sec-head"><span class="lbl lbl-faint">01 &nbsp;/&nbsp; Signal</span></div>
+
+  <p class="lede rv">I shoot, direct and edit video, and I work across broadcast and network engineering.</p>
+  <p class="body-text rv">I came to the engineering side through family in the industry and a lot of self teaching. I have run ThriceZed since 2021, producing work for athletes, schools and programs, and building the software I wanted to exist along the way.</p>
 </section>
 
-<!-- ---------------- WORK ---------------- -->
-<section class="section" id="work">
-  <div class="wrap">
-    <div class="sec-label">Work</div>
-    <h2>Software I have shipped.</h2>
+<!-- ---------------- 02 BUILT ---------------- -->
+<section class="sec wrap" id="work">
+  <div class="node"><i></i><b></b></div>
+  <div class="sec-head"><span class="lbl lbl-faint">02 &nbsp;/&nbsp; Built</span><h2>Software</h2></div>
 
-    <div class="projects">
-
-      <article class="project">
-        <div class="project-shot">
+  <article class="piece rv">
+    <div class="piece-grid">
+      <div class="piece-meta">
+        <div class="lbl k">Blender add-on</div>
+        <div class="lbl lbl-faint">v0.9.1 &nbsp;/&nbsp; Win &middot; macOS &middot; Linux</div>
+      </div>
+      <div>
+        <h3>TTSP</h3>
+        <p>ThriceZed Tracking Studio Pro. A camera tracking add-on that brings a full matchmove workflow into Blender, built to get a clean, reliable solve quickly.</p>
+        <div class="piece-links">
+          <a class="lnk" href="https://github.com/ThriceZed/thricezed-website/releases/download/ttsp-v0.9.1/TTSP_v0.9.1.zip">Download</a>
+        </div>
+        <div class="shot" style="margin-top:1.8rem;">
           <img src="assets/img/ttsp-screenshot.jpg" alt="TTSP solving a camera track inside Blender">
         </div>
-        <div class="project-body">
-          <div class="kicker">Blender add-on</div>
-          <h3>TTSP</h3>
-          <p>ThriceZed Tracking Studio Pro. A camera tracking add-on that brings a full matchmove workflow into Blender, built to get a clean, reliable solve quickly.</p>
-          <div class="project-actions">
-            <a class="btn" href="https://github.com/ThriceZed/thricezed-website/releases/download/ttsp-v0.9.1/TTSP_v0.9.1.zip">Download</a>
-            <span class="meta-note">v0.9.1 &middot; Windows, macOS, Linux</span>
-          </div>
-        </div>
-      </article>
+      </div>
+    </div>
+  </article>
 
-      <article class="project">
-        <div class="project-shot">
+  <article class="piece rv">
+    <div class="piece-grid">
+      <div class="piece-meta">
+        <div class="lbl k">macOS app</div>
+        <div class="lbl lbl-faint">v1.0.0 &nbsp;/&nbsp; macOS</div>
+      </div>
+      <div>
+        <h3>TZPFM</h3>
+        <p>ThriceZed Project File Manager. A native Mac app for designing nested folder structures once, saving them as templates, and building them anywhere on disk.</p>
+        <div class="piece-links">
+          <a class="lnk" href="https://github.com/ThriceZed/thricezed-website/releases/download/tzpfm-v1.0.0/TZPFM_v1.0.0.dmg">Download</a>
+        </div>
+        <div class="shot" style="margin-top:1.8rem;">
           <img src="assets/img/tzpfm-screenshot.png" alt="TZPFM building a nested project folder template">
         </div>
-        <div class="project-body">
-          <div class="kicker">macOS app</div>
-          <h3>TZPFM</h3>
-          <p>ThriceZed Project File Manager. A native Mac app for designing nested folder structures once, saving them as templates, and building them anywhere on disk.</p>
-          <div class="project-actions">
-            <a class="btn" href="https://github.com/ThriceZed/thricezed-website/releases/download/tzpfm-v1.0.0/TZPFM_v1.0.0.dmg">Download</a>
-            <span class="meta-note">v1.0.0 &middot; macOS</span>
-          </div>
-        </div>
-      </article>
+      </div>
+    </div>
+  </article>
+</section>
 
+<!-- ---------------- 03 SHOT ---------------- -->
+<section class="sec wrap" id="creative">
+  <div class="node"><i></i><b></b></div>
+  <div class="sec-head"><span class="lbl lbl-faint">03 &nbsp;/&nbsp; Shot</span><h2>Creative</h2></div>
+
+  <div class="rows rv">
+    <div class="row">
+      <span class="lbl when">Film</span>
+      <div><h3>Narrative and sport</h3><div class="sub">Reveal pieces, highlight films and short form work.</div></div>
+      <span class="lbl lbl-faint">In transit</span>
+    </div>
+    <div class="row">
+      <span class="lbl when">CGI</span>
+      <div><h3>3D and compositing</h3><div class="sub">Tracked inserts, environments and motion built in Blender.</div></div>
+      <span class="lbl lbl-faint">In transit</span>
+    </div>
+    <div class="row">
+      <span class="lbl when">Design</span>
+      <div><h3>Titles and identity</h3><div class="sub">Wordmarks, title treatments and graphics for film work.</div></div>
+      <span class="lbl lbl-faint">In transit</span>
     </div>
   </div>
 </section>
 
-<!-- ---------------- CREATIVE ---------------- -->
-<section class="section" id="creative">
-  <div class="wrap">
-    <div class="sec-label">Creative</div>
-    <h2>Film, CGI and design.</h2>
-    <p class="body-text" style="margin-bottom:2.4rem;">Selected pieces. More on Instagram.</p>
+<!-- ---------------- 04 ROUTED ---------------- -->
+<section class="sec wrap" id="experience">
+  <div class="node"><i></i><b></b></div>
+  <div class="sec-head"><span class="lbl lbl-faint">04 &nbsp;/&nbsp; Routed</span><h2>Experience</h2></div>
 
-    <div class="creative">
-      <div class="cre-card"><div><div class="t">Film</div><div class="s">Coming soon</div></div></div>
-      <div class="cre-card"><div><div class="t">CGI</div><div class="s">Coming soon</div></div></div>
-      <div class="cre-card"><div><div class="t">Design</div><div class="s">Coming soon</div></div></div>
-    </div>
-  </div>
-</section>
-
-<!-- ---------------- EXPERIENCE ---------------- -->
-<section class="section" id="experience">
-  <div class="wrap">
-    <div class="sec-label">Experience</div>
-    <h2>Where I have worked.</h2>
-
-    <div class="entry">
-      <div class="when">2021 &ndash; Present</div>
+  <div class="rows rv">
+    <div class="row">
+      <span class="lbl when">2021 &ndash; Present</span>
       <div>
         <h3>Founder, Videographer</h3>
-        <div class="org">ThriceZed</div>
-        <p>Started filming in 2021 and began taking clients in 2024. Produced game day and highlight work for athletes, schools and athletic programs, handling everything from shooting and editing to pricing, scheduling and client delivery. Also built and released the software tools above.</p>
+        <div class="sub">ThriceZed. Started filming in 2021, began taking clients in 2024. Game day and highlight work for athletes, schools and athletic programs, handling shooting, editing, pricing, scheduling and delivery. Built and shipped the software above.</div>
       </div>
+      <span class="lbl lbl-faint">Self employed</span>
     </div>
-
-    <div class="entry">
-      <div class="when">Sep 2026 &ndash; Present</div>
+    <div class="row">
+      <span class="lbl when">Sep 2026 &ndash; Present</span>
       <div>
         <h3>Team Member</h3>
-        <div class="org">Autobell Car Wash</div>
-        <p>Customer facing work in a high volume, fast turnaround environment.</p>
+        <div class="sub">Autobell Car Wash. Customer facing work in a high volume, fast turnaround environment.</div>
       </div>
+      <span class="lbl lbl-faint">Charlotte, NC</span>
     </div>
   </div>
 </section>
 
-<!-- ---------------- EDUCATION ---------------- -->
-<section class="section" id="education">
-  <div class="wrap">
-    <div class="sec-label">Education</div>
+<!-- ---------------- 05 SOURCE ---------------- -->
+<section class="sec wrap" id="education">
+  <div class="node"><i></i><b></b></div>
+  <div class="sec-head"><span class="lbl lbl-faint">05 &nbsp;/&nbsp; Source</span><h2>Education</h2></div>
 
-    <div class="entry">
-      <div class="when">Current</div>
+  <div class="rows rv">
+    <div class="row">
+      <span class="lbl when">Current</span>
       <div>
         <h3>Weddington High School</h3>
-        <div class="org">Charlotte, North Carolina</div>
-        <p>Studying alongside self directed work in broadcast systems, networking and software development.</p>
+        <div class="sub">Studying alongside self directed work in broadcast systems, networking and software development.</div>
       </div>
+      <span class="lbl lbl-faint">Charlotte, NC</span>
     </div>
   </div>
 </section>
 
-<!-- ---------------- CONTACT ---------------- -->
-<section class="section" id="contact">
-  <div class="wrap">
-    <div class="sec-label">Contact</div>
-    <h2>Get in touch.</h2>
+<!-- ---------------- 06 PATCH ---------------- -->
+<section class="sec wrap" id="contact">
+  <div class="node"><i></i><b></b></div>
+  <div class="sec-head"><span class="lbl lbl-faint">06 &nbsp;/&nbsp; Patch</span><h2>Contact</h2></div>
 
-    <div class="contact-row">
-      <div class="contact-item">
-        <div class="k">Email</div>
-        <a class="v" href="mailto:thricezed@gmail.com">thricezed@gmail.com</a>
-      </div>
-      <div class="contact-item">
-        <div class="k">Instagram</div>
-        <a class="v" href="https://www.instagram.com/thricezed" target="_blank" rel="noopener">@thricezed</a>
-      </div>
+  <div class="contact-grid rv">
+    <div>
+      <div class="lbl k">Email</div>
+      <a class="v" href="mailto:thricezed@gmail.com">thricezed@gmail.com</a>
+    </div>
+    <div>
+      <div class="lbl k">Instagram</div>
+      <a class="v" href="https://www.instagram.com/thricezed" target="_blank" rel="noopener">@thricezed</a>
     </div>
   </div>
 </section>
 
 <footer class="foot">
-  <span>&copy; 2026 Nicholas Golden</span>
-  <span>Charlotte, North Carolina</span>
+  <span class="lbl lbl-faint">&copy; 2026 Nicholas Golden</span>
+  <span class="lbl lbl-faint">Charlotte, North Carolina</span>
 </footer>
 
+<script>
+(function () {
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* --- spine fill + travelling head follow scroll progress --- */
+  var fill = document.getElementById('spine-fill');
+  var head = document.getElementById('spine-head');
+  var ticking = false;
+
+  function draw() {
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    var p = h > 0 ? Math.min(1, Math.max(0, window.scrollY / h)) : 0;
+    var y = p * window.innerHeight;
+    if (fill) fill.style.height = (window.scrollY + y) + 'px';
+    if (head) head.style.top = y + 'px';
+    ticking = false;
+  }
+  function onScroll() {
+    if (!ticking) { ticking = true; requestAnimationFrame(draw); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', draw);
+  draw();
+
+  /* --- light each section as it routes into view --- */
+  var targets = document.querySelectorAll('.hero, .sec, .rv');
+  if (!('IntersectionObserver' in window) || reduce) {
+    targets.forEach(function (t) { t.classList.add('lit'); });
+    return;
+  }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { e.target.classList.add('lit'); io.unobserve(e.target); }
+    });
+  }, { rootMargin: '0px 0px -12% 0px', threshold: 0.08 });
+  targets.forEach(function (t) { io.observe(t); });
+})();
+</script>
 </body>
 </html>
