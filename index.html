@@ -3,92 +3,180 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ThriceZed — Sports Cinematography</title>
-<meta name="description" content="ThriceZed captures game-day highlight films for athletes, schools, and businesses.">
-<link rel="icon" href="assets/img/logo.png">
+<title>Nicholas Golden</title>
+<meta name="description" content="Nicholas Golden. Videography, cinematography, editing, broadcast engineering and network engineering. Based in Charlotte, North Carolina.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=7">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css?v=1">
 </head>
 <body>
 
-<header class="site-header">
-  <a href="index.html" class="logo"><img src="assets/img/logo.png" alt="ThriceZed"></a>
-  <nav class="site-nav">
-    <ul class="nav-links">
-      <li><a href="index.html" class="active">Home</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="services.html">Services</a></li>
-      <li><a href="schedule.html">Schedule</a></li>
-      <li><a href="software.html">Software</a></li>
-      <li><a href="portfolio.html">Portfolio</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-    <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
-  </nav>
+<nav class="nav">
+  <a href="#top" class="nav-name">Nicholas Golden</a>
+  <ul class="nav-links">
+    <li><a href="#work">Work</a></li>
+    <li><a href="#creative">Creative</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- ---------------- HERO ---------------- -->
+<header class="hero wrap" id="top">
+  <div class="hero-grid">
+    <div>
+      <h1>I make things that <em>move</em>, and the systems that carry them.</h1>
+
+      <div class="disciplines">
+        <span>Videography</span>
+        <span>Cinematography</span>
+        <span>Editing</span>
+        <span>Broadcast Engineering</span>
+        <span>Network Engineering</span>
+      </div>
+
+      <p class="hero-meta">Charlotte, North Carolina</p>
+    </div>
+
+    <div class="portrait">
+      <!-- Replace this block with: <img src="assets/img/portrait.jpg" alt="Nicholas Golden"> -->
+      <div class="ph">Portrait<br>coming</div>
+    </div>
+  </div>
 </header>
 
-<section class="hero">
-  <div class="hero-content">
-    <div class="hero-eyebrow">Sports Cinematography</div>
-    <h1>
-      <span class="line">Sports</span>
-      <span class="line">Captured</span>
-      <span class="line">Cinematically</span>
-    </h1>
-    <p class="sub">ThriceZed films high-quality sports video for Individuals, Schools, and Athletic Programs.</p>
-    <div class="hero-actions">
-      <a href="services.html" class="btn btn-solid">See Packages</a>
-      <a href="portfolio.html" class="btn">View Portfolio</a>
-    </div>
-  </div>
-  <div class="hero-visual">
-    <video autoplay muted loop playsinline>
-      <source src="videos/logo-animation.mp4" type="video/mp4">
-    </video>
+<!-- ---------------- ABOUT ---------------- -->
+<section class="section" id="about">
+  <div class="wrap">
+    <div class="sec-label">About</div>
+    <p class="lede">I am a filmmaker based in Charlotte, North Carolina. I shoot, direct and edit video, and I work across broadcast and network engineering, which I came to through family in the industry and a lot of self teaching.</p>
+    <p class="body-text" style="margin-top:1.3rem;">I have run ThriceZed since 2021, producing work for athletes, schools and programs, and building the software I wanted to exist along the way. That includes a camera tracking addon for Blender and a project manager for macOS, both of which are below.</p>
   </div>
 </section>
 
-<section class="container">
-  <div class="reveal">
-    <h2>Built for game day.</h2>
-  </div>
-  <div class="grid-3" style="margin-top:3rem;">
-    <div class="card reveal">
-      <h3>Individuals</h3>
-      <p>Highlight reels built for recruiting and portfolio building made to present you as a high-performance athlete.</p>
-    </div>
-    <div class="card reveal">
-      <h3>Schools</h3>
-      <p>Simple bulk pricing for team-wide coverage and video.</p>
-    </div>
-    <div class="card reveal">
-      <h3>Athletic Programs</h3>
-      <p>Popularizing your program and giving viewers a sample of what happens during your program.</p>
+<!-- ---------------- WORK ---------------- -->
+<section class="section" id="work">
+  <div class="wrap">
+    <div class="sec-label">Work</div>
+    <h2>Software I have shipped.</h2>
+
+    <div class="projects">
+
+      <article class="project">
+        <div class="project-shot">
+          <img src="assets/img/ttsp-screenshot.jpg" alt="TTSP solving a camera track inside Blender">
+        </div>
+        <div class="project-body">
+          <div class="kicker">Blender add-on</div>
+          <h3>TTSP</h3>
+          <p>ThriceZed Tracking Studio Pro. A camera tracking add-on that brings a full matchmove workflow into Blender, built to get a clean, reliable solve quickly.</p>
+          <div class="project-actions">
+            <a class="btn" href="https://github.com/ThriceZed/thricezed-website/releases/download/ttsp-v0.9.1/TTSP_v0.9.1.zip">Download</a>
+            <span class="meta-note">v0.9.1 &middot; Windows, macOS, Linux</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project-shot">
+          <img src="assets/img/tzpfm-screenshot.png" alt="TZPFM building a nested project folder template">
+        </div>
+        <div class="project-body">
+          <div class="kicker">macOS app</div>
+          <h3>TZPFM</h3>
+          <p>ThriceZed Project File Manager. A native Mac app for designing nested folder structures once, saving them as templates, and building them anywhere on disk.</p>
+          <div class="project-actions">
+            <a class="btn" href="https://github.com/ThriceZed/thricezed-website/releases/download/tzpfm-v1.0.0/TZPFM_v1.0.0.dmg">Download</a>
+            <span class="meta-note">v1.0.0 &middot; macOS</span>
+          </div>
+        </div>
+      </article>
+
     </div>
   </div>
 </section>
 
-<section class="container">
-  <div class="reveal" style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:1.5rem; padding:3rem 0;">
-    <h2 style="margin:0;">Ready to get<br>your game filmed?</h2>
-    <a href="services.html" class="btn btn-solid">View Pricing</a>
+<!-- ---------------- CREATIVE ---------------- -->
+<section class="section" id="creative">
+  <div class="wrap">
+    <div class="sec-label">Creative</div>
+    <h2>Film, CGI and design.</h2>
+    <p class="body-text" style="margin-bottom:2.4rem;">Selected pieces. More on Instagram.</p>
+
+    <div class="creative">
+      <div class="cre-card"><div><div class="t">Film</div><div class="s">Coming soon</div></div></div>
+      <div class="cre-card"><div><div class="t">CGI</div><div class="s">Coming soon</div></div></div>
+      <div class="cre-card"><div><div class="t">Design</div><div class="s">Coming soon</div></div></div>
+    </div>
   </div>
 </section>
 
-<footer class="site-footer">
-  <img src="assets/img/logo.png" alt="ThriceZed">
-  <div class="social-links">
-    <a href="https://www.instagram.com/thricezed" target="_blank" rel="noopener">Instagram</a>
-    <a href="legal.html">Legal</a>
-    <a href="staff.html">Staff</a>
+<!-- ---------------- EXPERIENCE ---------------- -->
+<section class="section" id="experience">
+  <div class="wrap">
+    <div class="sec-label">Experience</div>
+    <h2>Where I have worked.</h2>
+
+    <div class="entry">
+      <div class="when">2021 &ndash; Present</div>
+      <div>
+        <h3>Founder, Videographer</h3>
+        <div class="org">ThriceZed</div>
+        <p>Started filming in 2021 and began taking clients in 2024. Produced game day and highlight work for athletes, schools and athletic programs, handling everything from shooting and editing to pricing, scheduling and client delivery. Also built and released the software tools above.</p>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="when">Sep 2026 &ndash; Present</div>
+      <div>
+        <h3>Team Member</h3>
+        <div class="org">Autobell Car Wash</div>
+        <p>Customer facing work in a high volume, fast turnaround environment.</p>
+      </div>
+    </div>
   </div>
-  <p>&copy; 2026 ThriceZed. All rights reserved.</p>
+</section>
+
+<!-- ---------------- EDUCATION ---------------- -->
+<section class="section" id="education">
+  <div class="wrap">
+    <div class="sec-label">Education</div>
+
+    <div class="entry">
+      <div class="when">Current</div>
+      <div>
+        <h3>Weddington High School</h3>
+        <div class="org">Charlotte, North Carolina</div>
+        <p>Studying alongside self directed work in broadcast systems, networking and software development.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ---------------- CONTACT ---------------- -->
+<section class="section" id="contact">
+  <div class="wrap">
+    <div class="sec-label">Contact</div>
+    <h2>Get in touch.</h2>
+
+    <div class="contact-row">
+      <div class="contact-item">
+        <div class="k">Email</div>
+        <a class="v" href="mailto:thricezed@gmail.com">thricezed@gmail.com</a>
+      </div>
+      <div class="contact-item">
+        <div class="k">Instagram</div>
+        <a class="v" href="https://www.instagram.com/thricezed" target="_blank" rel="noopener">@thricezed</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <span>&copy; 2026 Nicholas Golden</span>
+  <span>Charlotte, North Carolina</span>
 </footer>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-<script src="js/main.js?v=2"></script>
 </body>
 </html>
