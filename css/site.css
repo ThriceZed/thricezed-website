@@ -1,7 +1,3 @@
-/* Nicholas Golden.
-   Plain. White paper, one grotesque, mono only for technical data.
-   No chrome, no overlays, no rules unless they do work. */
-
 :root {
   --paper: #ffffff;
   --ink:   #121212;
@@ -33,7 +29,6 @@ a { color: inherit; text-decoration: none; }
 
 .page { max-width: var(--maxw); margin: 0 auto; padding: clamp(2rem, 5vw, 3.5rem) var(--pad) clamp(5rem, 10vw, 8rem); }
 
-/* mono is reserved for technical data: dates, versions, specs, labels */
 .m {
   font-family: var(--mono);
   font-size: 0.7rem;
@@ -44,7 +39,6 @@ a { color: inherit; text-decoration: none; }
 }
 .m-faint { color: var(--faint); }
 
-/* ---------- masthead ---------- */
 .top {
   display: flex; align-items: flex-start; justify-content: space-between;
   gap: 2rem; margin-bottom: clamp(5rem, 16vw, 12rem);
@@ -55,7 +49,6 @@ a { color: inherit; text-decoration: none; }
 .top nav a { font-size: 0.86rem; color: var(--grey); transition: color .2s ease; }
 .top nav a:hover { color: var(--ink); }
 
-/* ---------- opening statement ---------- */
 .intro {
   font-size: clamp(1.5rem, 4.2vw, 2.6rem);
   line-height: 1.22;
@@ -65,23 +58,19 @@ a { color: inherit; text-decoration: none; }
 }
 .intro-sub { color: var(--grey); max-width: 52ch; font-size: 1.02rem; }
 
-/* ---------- sections ---------- */
-section { margin-top: clamp(4.5rem, 11vw, 9rem); }
+section { margin-top: clamp(4rem, 9vw, 7rem); }
 .sec-label { margin-bottom: 1.6rem; }
 
-/* two column record: technical data left, content right */
 .rec {
   display: grid;
   grid-template-columns: 1fr;
   gap: 0.35rem 3rem;
-  padding: 1.35rem 0;
-  border-top: 1px solid var(--hair);
+  padding: 1.15rem 0;
 }
 @media (min-width: 740px) {
   .rec { grid-template-columns: 180px 1fr 130px; align-items: baseline; }
   .rec .end { text-align: right; }
 }
-.rec:last-child { border-bottom: 1px solid var(--hair); }
 
 .rec h3 { font-size: 1.02rem; font-weight: 500; letter-spacing: -0.015em; }
 .rec p  { color: var(--grey); font-size: 0.95rem; margin-top: 0.3rem; max-width: 58ch; }
@@ -94,7 +83,6 @@ section { margin-top: clamp(4.5rem, 11vw, 9rem); }
 }
 .dl:hover { opacity: 0.5; }
 
-/* ---------- contact ---------- */
 .reach { display: flex; flex-wrap: wrap; gap: 0.5rem 3.5rem; }
 .reach a { font-size: 1.15rem; font-weight: 500; letter-spacing: -0.02em;
   border-bottom: 1px solid var(--hair); transition: border-color .2s ease; }
@@ -102,7 +90,6 @@ section { margin-top: clamp(4.5rem, 11vw, 9rem); }
 
 .colophon { margin-top: clamp(4.5rem, 11vw, 9rem); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem; }
 
-/* ---------- motion: barely there ---------- */
 .rv { opacity: 0; transform: translateY(8px); transition: opacity .55s ease, transform .55s ease; }
 .rv.lit { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) { .rv { opacity: 1; transform: none; transition: none; } }
