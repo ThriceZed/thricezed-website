@@ -58,10 +58,18 @@ a { color: inherit; text-decoration: none; }
 
 .portrait {
   display: none;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 1200 / 1301;
   border: 1px solid var(--hair);
   place-items: center;
   width: 100%;
+  overflow: hidden;
+}
+
+.portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }
 
 @media (min-width: 880px) {
