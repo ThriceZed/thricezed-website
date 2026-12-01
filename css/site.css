@@ -49,12 +49,32 @@ a { color: inherit; text-decoration: none; }
 .top nav a { font-size: 0.86rem; color: var(--grey); transition: color .2s ease; }
 .top nav a:hover { color: var(--ink); }
 
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(2rem, 5vw, 3.5rem);
+  align-items: start;
+}
+
+.portrait {
+  aspect-ratio: 4 / 5;
+  border: 1px solid var(--hair);
+  display: grid;
+  place-items: center;
+  width: 100%;
+}
+
+@media (min-width: 880px) {
+  .hero-grid { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); align-items: center; }
+  .portrait { max-width: 300px; margin-left: auto; }
+}
+
 .intro {
   font-size: clamp(1.5rem, 4.2vw, 2.6rem);
   line-height: 1.22;
   letter-spacing: -0.028em;
-  max-width: 24ch;
-  margin-bottom: 1.6rem;
+  max-width: 20ch;
+  margin-bottom: 1.4rem;
 }
 .intro-sub { color: var(--grey); max-width: 52ch; font-size: 1.02rem; }
 
