@@ -79,8 +79,7 @@ section {
   padding: 1.15rem 0;
 }
 @media (min-width: 740px) {
-  .rec { grid-template-columns: 180px 1fr 130px; align-items: baseline; }
-  .rec .end { text-align: right; }
+  .rec { grid-template-columns: 180px 1fr; align-items: baseline; }
 }
 
 .rec h3 { font-size: 1.02rem; font-weight: 500; letter-spacing: -0.015em; }
